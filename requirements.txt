@@ -1,0 +1,35 @@
+python-dotenv
+
+langchain
+langchain-community
+langchain-core
+
+langchain-groq
+langchain-huggingface
+langchain-chroma
+
+pymupdf
+sentence-transformers
+chromadb
+
+pathlib
+
+docx2txt
+openpyxl
+unstructured
+    networkx
+pandas
+msoffcrypto-tool
+
+fastapi
+uvicorn
+
+python-magic
+python-pptx
+
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+# langchain-google-community unstructured
+
+boto3
